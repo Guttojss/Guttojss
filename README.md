@@ -33,10 +33,6 @@
 
 <p><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,supabase,postgres,vercel&theme=dark" alt="Next.js, React, Tailwind CSS, Supabase, PostgreSQL, Vercel" /></p>
 
-**Tools**
-
-<p><img src="https://skillicons.dev/icons?i=figma,unity,arduino&theme=dark" alt="Figma, Unity, Arduino" /></p>
-
 <details>
 <summary><strong>School &amp; earlier projects</strong></summary>
 <br />
